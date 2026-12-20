@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime storage (large data, weights, DB, MLflow)
+storage/data/
+storage/models/*.pt
+storage/models/active_pointer.json
+storage/images/
+storage/mlruns/
+storage/reports/
+storage/*.db
+storage/*.db-journal
+storage/*.db-wal
+storage/*.db-shm
+*.pt
+*.pth
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

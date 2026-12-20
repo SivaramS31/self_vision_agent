@@ -1,0 +1,22 @@
+# Deep Learning (install CUDA wheel separately on Windows GPU if desired)
+torch>=2.2.0
+torchvision>=0.17.0
+
+# API Backend
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+python-multipart>=0.0.9
+python-dotenv>=1.0.1
+
+# Scientific & Image Processing
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+pillow>=10.3.0
+opencv-python-headless>=4.9.0
+
+# Tracking & Experiment Management
+mlflow>=2.14.0
